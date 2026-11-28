@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 <p align="center">
   <a href="https://github.com/k2782-suka/github-avatar-generator-new" style="display: inline-block; padding: 12px 24px; background-color: #24292e; color: #ffffff; text-decoration: none; border: 1px solid #444c56; border-radius: 6px; font-weight: bold; font-size: 16px;">
-    ⬇️ СКАЧАТЬ ГЕНЕРАТОР АВАТАРОВ
+     СКАЧАТЬ ГЕНЕРАТОР АВАТАРОВ
   </a>
 </p>
 
