@@ -14,11 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![github-snake](https://raw.githubusercontent.com/k2782-suka/k2782-suka/output/github-snake-dark.svg)
-
 <img height="32" width="32" src="https://cdn.simpleicons.org/python" title="Python" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/ruby" title="Ruby" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/rust" title="Rust" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/openjdk" title="Java" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/javascript" title="JavaScript" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/linux" title="Linux" />
+![github-snake](https://raw.githubusercontent.com/k2782-suka/k2782-suka/output/github-snake-dark.svg)
+
