@@ -20,5 +20,6 @@ Here are some ideas to get you started:
 <img height="32" width="32" src="https://cdn.simpleicons.org/openjdk" title="Java" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/javascript" title="JavaScript" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/linux" title="Linux" />
+
 ![github-snake](https://raw.githubusercontent.com/k2782-suka/k2782-suka/output/github-snake-dark.svg)
 
