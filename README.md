@@ -14,12 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<img height="32" width="32" src="https://cdn.simpleicons.org/python" title="Python" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/ruby" title="Ruby" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/rust" title="Rust" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/openjdk" title="Java" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/javascript" title="JavaScript" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/linux" title="Linux" />
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" height="50" alt="Python" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" width="50" height="50" alt="Ruby" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="50" height="50" alt="Rust" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="50" height="50" alt="Java" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="50" height="50" alt="Linux" style="background-color: #2d333b; padding: 10px; border-radius: 12px; margin: 5px;" />
+</div>
 
 ![github-snake](https://raw.githubusercontent.com/k2782-suka/k2782-suka/output/github-snake-dark.svg)
 
