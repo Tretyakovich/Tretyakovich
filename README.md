@@ -29,7 +29,5 @@ Here are some ideas to get you started:
   </a>
 </p>
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=k2782-suka&show_icons=true&theme=radical&locale=ru)](https://github.com/anuraghazra/github-readme-stats)
-
 ![github-snake](https://raw.githubusercontent.com/k2782-suka/k2782-suka/output/github-snake-dark.svg)
 
